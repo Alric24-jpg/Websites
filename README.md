@@ -1,11 +1,3 @@
-# Example Links
-
-- [Google](https://www.google.com)
-- [GitHub](https://github.com)
-- [Wikipedia](https://www.wikipedia.org)
-- [OpenAI](https://www.openai.com)
-- [Stack Overflow](https://stackoverflow.com)
-
 # Games
 
 - [Libre Corsa](https://librecorsa.org/)
