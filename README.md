@@ -10,7 +10,7 @@
 - [Apex Drawn](https://apexdrawn.com/)
 - [CityRT](https://cityrt.com/en/)
 - [3D Tuning](https://www.3dtuning.com/en-US/home)
-- [BoardGames] (https://boaredgames.org/)
+- [BoardGames](https://boaredgames.org/)
 
 
 # Entertainment
