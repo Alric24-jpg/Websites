@@ -11,6 +11,8 @@
 - [CityRT](https://cityrt.com/en/)
 - [3D Tuning](https://www.3dtuning.com/en-US/home)
 - [BoardGames](https://boaredgames.org/)
+- [Mana](https://mana.gs/)
+- [Browser GP](https://browsergp.com/)
 
 
 # Entertainment
@@ -18,6 +20,9 @@
 - [HackerTube](https://hackertube.stream/)
 - [Radio Garden](https://radio.garden/)
 - [Binge Browse](https://bingebrowse.net/)
+- [Windows 98 SIM](https://win98.si/)
+- [Destroy any website](https://destroy.spritefusion.com/)
+- [Tabworthy](https://tabworthy.pages.dev/)
 
 # Misc
 
@@ -27,5 +32,13 @@
 - [OSINT4ALL](https://start.me/p/L1rEYQ/osint4all)
 - [Ba Ba Dum](https://babadum.com/)
 - [Geometric Art](https://geometric-art.com/en)
-
+- [DevOpsLab](https://devopslabs.dev/)
+- [SwitchLab](https://switchlab.dev/)
+- [MMM Page](https://mmm.page/)
+- [OMG LOL](https://home.omg.lol/)
+- [NandoMP4](https://www.nandomp4.com/)
+- [Grainrad](https://grainrad.com/)
+- [stirling-PDF](https://www.stirling.com/)
+- [Distro Sea](https://distrosea.com/)
+- 
 
